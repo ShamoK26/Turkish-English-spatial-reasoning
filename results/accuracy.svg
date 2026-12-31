@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 675 350" font-family="sans-serif" font-size="13">
+<rect width="675" height="350" fill="white"/>
+<rect x="55" y="14" width="12" height="12" fill="#1f5fa8"/><text x="72" y="25">Türkçe</text>
+<rect x="205" y="14" width="12" height="12" fill="#8fb8e0"/><text x="222" y="25">Türkçe + ilgisiz</text>
+<rect x="355" y="14" width="12" height="12" fill="#b4531a"/><text x="372" y="25">İngilizce</text>
+<rect x="505" y="14" width="12" height="12" fill="#efb48c"/><text x="522" y="25">İngilizce + ilgisiz</text>
+<line x1="55" x2="655" y1="300.0" y2="300.0" stroke="#ddd"/><text x="47" y="304.0" text-anchor="end">%0</text>
+<line x1="55" x2="655" y1="260.0" y2="260.0" stroke="#ddd"/><text x="47" y="264.0" text-anchor="end">%10</text>
+<line x1="55" x2="655" y1="220.0" y2="220.0" stroke="#ddd"/><text x="47" y="224.0" text-anchor="end">%20</text>
+<line x1="55" x2="655" y1="180.0" y2="180.0" stroke="#ddd"/><text x="47" y="184.0" text-anchor="end">%30</text>
+<line x1="55" x2="655" y1="140.0" y2="140.0" stroke="#ddd"/><text x="47" y="144.0" text-anchor="end">%40</text>
+<line x1="55" x2="655" y1="100.0" y2="100.0" stroke="#ddd"/><text x="47" y="104.0" text-anchor="end">%50</text>
+<line x1="55" x2="655" y1="60.0" y2="60.0" stroke="#ddd"/><text x="47" y="64.0" text-anchor="end">%60</text>
+<rect x="95" y="157.14285714285714" width="50" height="142.85714285714286" fill="#1f5fa8"/><text x="120" y="152.14285714285714" text-anchor="middle">%35,7</text>
+<rect x="151" y="171.4285714285714" width="50" height="128.5714285714286" fill="#8fb8e0"/><text x="176" y="166.4285714285714" text-anchor="middle">%32,1</text>
+<rect x="207" y="178.57142857142858" width="50" height="121.42857142857142" fill="#b4531a"/><text x="232" y="173.57142857142858" text-anchor="middle">%30,4</text>
+<rect x="263" y="171.4285714285714" width="50" height="128.5714285714286" fill="#efb48c"/><text x="288" y="166.4285714285714" text-anchor="middle">%32,1</text>
+<text x="204" y="320.0" text-anchor="middle">qwen2.5-7b-instruct-q4_k_m</text>
+<rect x="395" y="192.85714285714286" width="50" height="107.14285714285714" fill="#1f5fa8"/><text x="420" y="187.85714285714286" text-anchor="middle">%26,8</text>
+<rect x="451" y="178.57142857142858" width="50" height="121.42857142857142" fill="#8fb8e0"/><text x="476" y="173.57142857142858" text-anchor="middle">%30,4</text>
+<rect x="507" y="164.28571428571428" width="50" height="135.71428571428572" fill="#b4531a"/><text x="532" y="159.28571428571428" text-anchor="middle">%33,9</text>
+<rect x="563" y="199.99999999999997" width="50" height="100.00000000000003" fill="#efb48c"/><text x="588" y="194.99999999999997" text-anchor="middle">%25,0</text>
+<text x="504" y="320.0" text-anchor="middle">turkish-llama-8b-instruct-v0.1-q4_k_m</text>
+<line x1="55" x2="655" y1="250.0" y2="250.0" stroke="#333" stroke-dasharray="5 4"/><text x="55" y="338" fill="#333">Kesikli çizgi: rastgele tahmin (%12,5)</text></svg>
